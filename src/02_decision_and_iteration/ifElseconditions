@@ -1,0 +1,18 @@
+#include<iostream>
+using namespace std;
+
+int main(){
+    
+    int x;
+    cout<<"enter a first no :";
+    cin>>x;
+    int y;
+    cout<<" enter a second no. :"
+    cin>>y
+    int sum = x+y;
+    cout<<sum;
+    if(sum <10){
+        cout<<" numner is less the 10" ;
+    }
+    else cout<<" sum is gretter then 10"
+}
